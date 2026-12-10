@@ -65,7 +65,61 @@ Triage the ticket as Agent 1
    
 4. Consider the business impact: Example- A customer-facing banking platform is unavailable for many users.
 
+5. Set the ticket properties:
 
+• Department: Online Banking
+• SLA: Sev-A
+• Priority: use the highest appropriate priority available in your lab.
+• Assignment: assign to an appropriate agent or the Major Incident Team if configured.
+
+6. Access-Control Exercise
+-After transferring the ticket to Online Banking, remain signed in as agent
+-Determine whether he can still view or modify it. Document what you observe and why you think the behavior changed.
+
+Then sign in as the administrator to ensure the ticket can be worked by an authorized agent.
+
+7. Work the ticket to resolution
+
+Add at least two internal or user-facing updates that demonstrate investigation and communication. Example stages:
+• Initial acknowledgement and impact assessment.
+• Resolution update describing the simulated corrective action and service restoration.
+
+Resolve the ticket only after the work log makes the sequence understandable to another technician.
+
+<h3>Part 2- CFO Laptop Issue </h3>
+
+Ticket 2: Executive Laptop Failure
+
+1. As an end user, create a ticket with a scenario similar to:
+“The CFO's laptop will no longer power on.”
+
+2. Choose Personal Computer Issues.
+
+3. Triage the ticket as Agent 1
+Consider both technical severity and business impact. A single device is affected, but the user is a senior executive whose inability to work may create significant business impact.
+
+4. Set the ticket properties:
+
+   • Department: Support
+
+   • SLA: Sev-B
+
+   • Assign to: Agent 1
+
+   • Priority: choose the level you believe is justified and be prepared to explain it.
+
+5. Work the ticket to resolution
+
+Add realistic notes such as:
+• Verified power source and charger.
+
+• Performed basic hardware troubleshooting.
+
+• Determined that replacement or repair is required.
+
+• Provided a loaner or replacement-device plan.
+
+Resolve the ticket with a clear user-facing summary
 
 <p>
 <img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
