@@ -51,7 +51,18 @@ Investigation → Communication → Resolution → Closure
 As an end user, create a ticket with a scenario similar to:
 “The entire mobile and online banking system is unavailable. Customers cannot log in or complete transactions.”
 
-22
+Triage the ticket as John
+1. Sign in as John.
+2. Open the ticket.
+3. Before changing anything, record or observe:
+   • Priority
+   • Department
+   • SLA
+   • Assigned agent/team
+   • Status
+4. Consider the business impact: a customer-facing banking platform is unavailable for many users.
+
+
 
 <p>
 <img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
