@@ -5,12 +5,9 @@
 </p>
 
 <h1>osTicket - Ticket Lifecycle: Intake Through Resolution</h1>
-This tutorial outlines the lifecycle of a ticket from intake to resolution within the open-source help desk ticketing system osTicket.<br />
+This tutorial is designed to allow me to work through a ticket lifecycle while working as an agent and an end user. I create tickets, respond to user issues, focus on priorities through SLA, and resolve issues in a timely manner. 
 
-
-<h2>Video Demonstration</h2>
-
-- ### [YouTube: How to create, work, and resolves tickets within osTicket](https://www.youtube.com)
+The purpose is to understand how to work through a ticket lifecycle, over observing the system interface.
 
 <h2>Environments and Technologies Used</h2>
 
