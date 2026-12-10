@@ -121,6 +121,30 @@ Add realistic notes such as:
 
 Resolve the ticket with a clear user-facing summary
 
+<h3>Part 3 — Department Visibility and Escalation Exercise</h3>
+
+Use one resolved or test ticket to explore ticket access.
+
+1. Sign in as Agent 1
+2. Move or transfer a ticket from Support to SysAdmins.
+3. Observe whether Agent 1 can still view and modify the ticket.
+4. Switch to an administrator account.
+5. Grant agent 1 or extended access to SysAdmins if your osTicket configuration supports it.
+6. Return to Agent Panel.
+7. Observe what he can see and what he can change.
+8. Compare view access with edit/ownership permissions.
+
+<h3>Part 4- Review the Ticket History</h3>
+
+1. Open each ticket and review its thread or history. Identify evidence of:
+• Ticket creation
+• Changes in department or assignment
+• SLA or priority changes
+• Agent responses
+• Internal notes, if used
+• Status changes
+• Resolution
+
 <p>
 <img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 </p>
