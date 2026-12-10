@@ -51,6 +51,7 @@ Investigation → Communication → Resolution → Closure
 As an end user, create a ticket with a scenario similar to:
 “The entire mobile and online banking system is unavailable. Customers cannot log in or complete transactions.”
 
+22
 
 <p>
 <img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
