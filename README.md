@@ -5,7 +5,7 @@
 </p>
 
 <h1>osTicket - Ticket Lifecycle: Intake Through Resolution</h1>
-This tutorial is designed to allow me to work through a ticket lifecycle while working as an agent and an end user. I create tickets, respond to user issues, focus on priorities through SLA, and resolve issues in a timely manner. 
+This tutorial is designed to allow me to work through a ticket lifecycle while working as an agent and an end user. I create support tickets (as a user), respond to tickets (as an agent), focus on priorities through SLA while resolving issues in a timely manner. 
 
 The purpose is to understand how to work through a ticket lifecycle, over observing the system interface.
 
@@ -17,7 +17,7 @@ The purpose is to understand how to work through a ticket lifecycle, over observ
 
 <h2>Operating Systems Used </h2>
 
-- Windows 10</b> (21H2)
+- Windows Server 22 (21H2)
 
 <h2>Ticket Lifecycle Stages</h2>
 
@@ -26,7 +26,31 @@ The purpose is to understand how to work through a ticket lifecycle, over observ
 - Working the Issue
 - Resolution
 
+<h2>Prerequisites</h2>
+
+Complete Labs 1 & 2. Confirm the following exist:
+• Departments: Support, SysAdmins, Online Banking
+
+• Agents created
+
+• SLAs: Sev-A, Sev-B, Sev-C & levels created
+
+• Users created
+
+• Help topics created in Lab 2
+
 <h2>Lifecycle Stages</h2>
+Ticket Lifecycle
+
+Intake → Triage → Classification → Assignment/Transfer → 
+
+Investigation → Communication → Resolution → Closure
+
+<h3>Part 1 — Ticket 1: Business-Critical Banking Outage </h3>
+
+As an end user, create a ticket with a scenario similar to:
+“The entire mobile and online banking system is unavailable. Customers cannot log in or complete transactions.”
+
 
 <p>
 <img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
