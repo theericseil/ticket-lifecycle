@@ -67,6 +67,8 @@ Triage the ticket as Agent 1
 
 5. Set the ticket properties:
 
+<img src="images/osticket-post11.png" alt="osTicket logo"/>
+
 • Department: Online Banking
 • SLA: Sev-A
 • Priority: use the highest appropriate priority available in your lab.
