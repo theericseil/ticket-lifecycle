@@ -128,7 +128,7 @@ Add realistic notes such as:
 
 Resolve the ticket with a clear user-facing summary
 
-<img src="osticket-post13.png" alt="osTicket logo"/>
+<img src="osticket-post14.png" alt="osTicket logo"/>
 
 <h3>Part 3 — Department Visibility and Escalation Exercise</h3>
 
@@ -168,4 +168,4 @@ Use one resolved or test ticket to explore ticket access.
 
 • Resolution
 
-<img src="osticket-post14.png" alt="osTicket logo"/>
+<img src="osticket-post13.png" alt="osTicket logo"/>
