@@ -67,9 +67,9 @@ Triage the ticket as Agent 1
 
 5. Set the ticket properties:
 
-<img src="images/osticket-post11.png" alt="osTicket logo"/>
+<img src="osticket-post11.png" alt="osTicket logo"/>
 
-/Users/ericseil/Documents/GitHub/ticket-lifecycle/osticket-post11.png
+<img src="osticket-post12.png" alt="osTicket logo"/>
 
 • Department: Online Banking
 • SLA: Sev-A
@@ -128,6 +128,8 @@ Add realistic notes such as:
 
 Resolve the ticket with a clear user-facing summary
 
+<img src="osticket-post13.png" alt="osTicket logo"/>
+
 <h3>Part 3 — Department Visibility and Escalation Exercise</h3>
 
 Use one resolved or test ticket to explore ticket access.
@@ -166,26 +168,4 @@ Use one resolved or test ticket to explore ticket access.
 
 • Resolution
 
-<p>
-<img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
-</p>
-<p>
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
-</p>
-<br />
-
-<p>
-<img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
-</p>
-<p>
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
-</p>
-<br />
-
-<p>
-<img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
-</p>
-<p>
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
-</p>
-<br />
+<img src="osticket-post14.png" alt="osTicket logo"/>
