@@ -69,6 +69,8 @@ Triage the ticket as Agent 1
 
 <img src="images/osticket-post11.png" alt="osTicket logo"/>
 
+/Users/ericseil/Documents/GitHub/ticket-lifecycle/osticket-post11.png
+
 • Department: Online Banking
 • SLA: Sev-A
 • Priority: use the highest appropriate priority available in your lab.
